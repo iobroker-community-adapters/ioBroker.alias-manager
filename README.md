@@ -101,6 +101,7 @@ Here you can:
 	### **WORK IN PROGRESS**
 -->
 ### **WORK IN PROGRESS**
+- (copilot) Adapter requires node.js >= 22.22.2 now
 - (copilot) Adapter requires admin >= 7.6.17 now
 - (mcm1957) unused backend code has been removed
 - (mcm1957) Dependencies have been updated.

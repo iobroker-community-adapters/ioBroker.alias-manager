@@ -30,8 +30,8 @@ Ideally, please use GitHub issues for this, with the best method achieved by set
 
 ![Screenshot](img/manual_screenshot_1.png)
 
-* (1) Klick on 'MANAGE ALIASES'
-* (2) To create a new alias, klick on 'NEW ALIAS' or
+* (1) Click on 'MANAGE ALIASES'
+* (2) To create a new alias, click on 'NEW ALIAS' or
 * (3) Select an existing alias to edit
 
 ![Screenshot](img/manual_screenshot_2b.png)
@@ -44,11 +44,11 @@ Ideally, please use GitHub issues for this, with the best method achieved by set
     * In the blue area you can configure the role, the type and - optional - the unit
 	* In the green area you can set optional min and max, and determine if the datapoint should be readonly (common.write is off) and if its value can be accessed (common.read is on - which will be the right setting for most cases)
 	* In the red area you can: 
-	    * (5) Configure the original ioBroker-datapoint, this alias-datapoint is linked to. Both (the original datapoint and the alias-datapoint) well be kept in sync.
+	    * (5) Configure the original ioBroker-datapoint, this alias-datapoint is linked to. Both (the original datapoint and the alias-datapoint) will be kept in sync.
 		* (6) Furthermore you can configure conversion-functions for read and write. 
 		    * Example: If you set ``val / 10`` as "Read-Function", the value of the alias-datapoint will always be 10 percent of the original datapoint. 
 			* In most cases you would then like to configure ``val * 10`` as "Write-Function", to also keep this ratio, when writing to the alias-datapoint.
-		* Please read more about that in the ioBroker-documentation about aliases under https://www.iobroker.net/#en/documentation/dev/aliases.md
+		* Please read more about that in the ioBroker documentation about aliases under https://www.iobroker.net/#en/documentation/dev/aliases.md
 
 ![Screenshot](img/manual_screenshot_3.png)
 * (1) When clicking on 'COPY ALIAS' to copy or
@@ -65,8 +65,8 @@ Here you can:
 	* Example: 
 	    * You have a fan with several datapoints like ``SET``, ``ERROR`` and ``UNREACH``
 		* These alias-datapoints are linked to original datapoints like ``hm-rpc.0.JEQ0698034.1.STATE``, ``hm-rpc.0.JEQ0698034.0.ERROR`` and ``hm-rpc.0.JEQ0698034.0.UNREACH``
-		* Now, if your device is broken and has to be replaced by a new one, its serial number will change, lets say, for example to ASDF1234
-		* To update all the links in all you alias-datapoints in one go you can search for ``hm-rpc.0.JEQ0698034`` and replace it by ``hm-rpc.0.ASDF1234``
+		* Now, if your device is broken and has to be replaced by a new one, its serial number will change, let's say, for example to ASDF1234
+		* To update all the links in all your alias-datapoints in one go you can search for ``hm-rpc.0.JEQ0698034`` and replace it by ``hm-rpc.0.ASDF1234``
 		* This is also useful, when creating new aliases, that are similar to an old one. Just copy the alias, set a new id and name and use the replacement-function, to adjust the linked datapoints
 
 ![Screenshot](img/manual_screenshot_5.png)
@@ -79,15 +79,15 @@ Here you can:
 
 ![Screenshot](img/manual_screenshot_6b.png)
 
-* (1) Klick on 'AUTOCREATE ALIASE'
+* (1) Click on 'AUTOCREATE ALIAS'
 
 ![Screenshot](img/manual_screenshot_7b.png)
 * (1) First select an ID of a device from the ioBroker object tree
-* (2) Then click on 'TRY TO CREATE ALIAS FROM THIS DEVICE'
+* (2) Then click on 'TRY TO CREATE AN ALIAS FROM THIS DEVICE'
 * (3) Afterwards you will find the determined settings for the Alias and
 * (4) A list of all datapoints of the selected device
     * All automatically recognized datapoints will be checked (only checked lines will be saved)
-	* If automatically recognized, the datapoint will have a 'Destination ID' set. This will be the corresponding datapoint of the alias (the original datapoint will be linked to this new alias-datapoint). The autocreate-function tries to match to stanardized datapoint-ids, depending on the type of device that was recognized. However, you can change the settings as you like, but every 'Destination ID' has to be unique.
+	* If automatically recognized, the datapoint will have a 'Destination ID' set. This will be the corresponding datapoint of the alias (the original datapoint will be linked to this new alias-datapoint). The autocreate-function tries to match to standardized datapoint-ids, depending on the type of device that was recognized. However, you can change the settings as you like, but every 'Destination ID' has to be unique.
 	* And finally you can enter a name for the destination alias-datapoint
 	* All NOT automatically recognized datapoints appear in the list unchecked. You can manually adjust the settings and activate the checkbox.
 	* (5) You can also manually add other datapoints to this list or clear the complete list
@@ -105,6 +105,7 @@ Here you can:
 - (copilot) Adapter requires admin >= 7.6.17 now
 - (mcm1957) unused backend code has been removed
 - (mcm1957) Dependencies have been updated.
+- (@Apollon77) Revised all texts and the translations
 
 ### 3.0.0 (2026-10-13)
 - (copilot) Adapter requires node.js >= 22 now

@@ -29,7 +29,7 @@
     "@iobroker/testing": "^6.3.6",
     "@tsconfig/node22": "^22.0.7",
     "@types/node": "^26.6.12",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.6",
     "ts-node": "^10.9.2",
     "typescript": "~6.0.3"
   },

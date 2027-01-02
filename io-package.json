@@ -102,23 +102,23 @@
       "pt": "Alias-Manager",
       "nl": "Alias-Manager",
       "fr": "Alias-Manager",
-      "it": "Alias-manager",
+      "it": "Alias-Manager",
       "es": "Alias-Manager",
       "pl": "Alias-Manager",
-      "uk": "Alias-Manager",
-      "zh-cn": "别名经理"
+      "uk": "Аліас-менеджер",
+      "zh-cn": "别名管理器"
     },
     "desc": {
       "en": "Manages and creates aliases",
       "de": "Verwaltet und erstellt Aliase",
-      "ru": "Управляет и создает псевдонимы",
+      "ru": "Управляет алиасами и создаёт их",
       "pt": "Gerencia e cria aliases",
       "nl": "Beheert en maakt aliassen",
       "fr": "Gère et crée des alias",
       "it": "Gestisce e crea alias",
       "es": "Administra y crea alias",
       "pl": "Zarządza i tworzy aliasy",
-      "uk": "Управління та створення псевдонімів",
+      "uk": "Керує аліасами та створює їх",
       "zh-cn": "管理和创建别名"
     },
     "authors": [
